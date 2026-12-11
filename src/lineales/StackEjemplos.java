@@ -84,27 +84,46 @@ public class StackEjemplos {
         // ([a] + {a+b}) -> TRUE
         // ([a + {a+b}) -> FALSE
 
-        String c = "(()[]";
+        //Expresion que se va a validar
+        String c = "(() [])";
         Stack<Character> stack = new Stack<>();
+
+        //toCharArray -> Convierte el texto en arreglo de caracteres para ir leyendo uno por uno
         for(char ch : c.toCharArray()){
-            if(ch == '(' || ch == '[' || ch == '{'){
+            if(ch == '(' || ch == '[' || ch == '{'){    
                 stack.push(ch);
-            } 
-            char u = stack.pop();
-            if((u == '(' && ch == ')') || (u == '[' && ch == ']') || ( u == '{' && ch == '}')){
+            } else if (ch == ')' || ch == ']' || ch == '}'){
+
+                //Se lo utiliza para preguntar si la pila esta vacia
+                //Lo utilizamos para dar una expresion invalida porque hubo un cierre pero nunca una apertura
+                if (stack.isEmpty()){
+                    System.out.println("Expresión invalida");
+                    return; //Corta el metodo
+                }
+
+                
+                //Como va a haber un cierre con una pila no vacía, sacamos la última apertura para compararla.
+                char u = stack.pop();
+                //Verifica los posibles validos o invalidos
+                if((u == '(' && ch != ')') 
+                    || (u == '[' && ch != ']') 
+                    || ( u == '{' && ch != '}')){
+                    System.out.println("Expresión invalida");
+                    return; //Corta el metodo
             
-            } else {
-                    System.out.println("Expresión inválida");   
-            } 
+                } 
+            }
+        }   
 
+            //Verifica si la pila ya se encuentra vacia o no, para saber si la expresion es valida
             if (stack.isEmpty()){
-                System.out.println("Expresion válida");
+                System.out.println("Expresión válida");
 
             } else {
-                System.out.println("Expresion invalida");
+                System.out.println("Expresión invalida");
             }
 
-        }
+        
     }
     
 }
