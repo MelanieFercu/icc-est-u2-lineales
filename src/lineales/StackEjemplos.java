@@ -90,17 +90,22 @@ public class StackEjemplos {
             if(ch == '(' || ch == '[' || ch == '{'){
                 stack.push(ch);
             } 
-
-            if(ch == ')' || ch == ']' || ch == '}'){
-                char u = stack.pop();
-                if (u == ch){
-                    System.out.println("Expresión válida");
-                } else {
+            char u = stack.pop();
+            if((u == '(' && ch == ')') || (u == '[' && ch == ']') || ( u == '{' && ch == '}')){
+            
+            } else {
                     System.out.println("Expresión inválida");   
-                } 
+            } 
 
+            if (stack.isEmpty()){
+                System.out.println("Expresion válida");
+
+            } else {
+                System.out.println("Expresion invalida");
             }
+
         }
     }
+    
 }
 
