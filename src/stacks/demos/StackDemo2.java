@@ -1,6 +1,7 @@
 package stacks.demos;
 import java.util.ArrayDeque;
 import java.util.Deque;
+
 public class StackDemo2 {
     static String reverse(String text) {
         String clean = text.strip();

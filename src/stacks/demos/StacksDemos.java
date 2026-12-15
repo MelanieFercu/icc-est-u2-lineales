@@ -1,5 +1,6 @@
 package stacks.demos;
 
+
 public class StacksDemos {
     public StacksDemos() {
         new StackDemo1() .run();

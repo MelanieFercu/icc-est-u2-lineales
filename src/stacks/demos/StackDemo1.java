@@ -4,6 +4,7 @@ package stacks.demos;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
+
 public class StackDemo1 {
 
     static void check(boolean ok) {

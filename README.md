@@ -63,6 +63,7 @@ diferentes estructuras de datos.
 public record Person(int id, String name, int age) {}
 ```
 
+
 ![alt text](assets/image.png)
 
 ## Demostraciones Guiadas
@@ -71,7 +72,7 @@ Implementaciones en `scr/stacks/demos/` coordinar por `StackDemos` e invocar des
 - **`StackDemo1.java`**: Validación de delimitadores
 - **`StackDemo2.java`**: Inversión del orden de palabras
 - **`StackDemo3.java`**: Evaluación de expreiones posfijas
-- **`StacksDemos.java`**: Clase coordinadora que ejecuta run() de caa demostración desde su cnstructor.
+- **`StacksDemos.java`**: Clase coordinadora que ejecuta run() de cada demostración desde su constructor.
 
 
 ## Material de referencia
