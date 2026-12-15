@@ -17,16 +17,18 @@ src/
 ├── models/
 │   └── Person.java
 ├── stacks/
-    ├── StacksEjemplos.java
-    ├── demos/
-    │   ├── StacksDemos.java
-    │   ├── StackDemo1.java
-    │   └── ...
-    └── exercises/
-        ├── StacksEjercicios.java
-        ├── StackEjercicio1.java
-        └── ...
-
+|    ├── StacksEjemplos.java
+|    ├── demos/
+|    │   ├── StacksDemos.java
+|    │   ├── StackDemo1.java
+|    │   ├── StackDemo2.java
+|    |   └── StackDemo3.java
+|    └── exercises/
+|        ├── StacksEjercicios.java
+|        ├── StackEjercicio1.java
+|        └── ...
+|
+└── .gitignore
 ```
 
 ## Componentes
@@ -62,6 +64,15 @@ public record Person(int id, String name, int age) {}
 ```
 
 ![alt text](assets/image.png)
+
+## Demostraciones Guiadas
+
+Implementaciones en `scr/stacks/demos/` coordinar por `StackDemos` e invocar desde `App Java`:
+- **`StackDemo1.java`**: Validación de delimitadores
+- **`StackDemo2.java`**: Inversión del orden de palabras
+- **`StackDemo3.java`**: Evaluación de expreiones posfijas
+- **`StacksDemos.java`**: Clase coordinadora que ejecuta run() de caa demostración desde su cnstructor.
+
 
 ## Material de referencia
 
