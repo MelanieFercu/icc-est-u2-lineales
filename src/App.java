@@ -4,9 +4,9 @@ import stacks.exercises.StacksEjercicios;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        //new StacksDemos();
+        new StacksDemos();
         new StacksEjercicios();
-        //new StackEjemplos();
+        new StackEjemplos();
         
     }
 }

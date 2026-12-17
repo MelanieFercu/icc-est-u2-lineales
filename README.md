@@ -26,7 +26,12 @@ src/
 |    └── exercises/
 |        ├── StacksEjercicios.java
 |        ├── StackEjercicio1.java
-|        └── ...
+|        ├── StackEjercicio2.java
+|        ├── StackEjercicio3.java
+|        ├── StackEjercicio5.java
+|        ├── StackEjercicio6.java
+|        ├── StackEjercicio7.java
+|        └── StackEjercicio10.java
 |
 └── .gitignore
 ```
@@ -68,11 +73,24 @@ public record Person(int id, String name, int age) {}
 
 ## Demostraciones Guiadas
 
-Implementaciones en `scr/stacks/demos/` coordinar por `StackDemos` e invocar desde `App Java`:
+Implementaciones en `scr/stacks/demos/` coordinar por `StackDemos` e invocar desde `App.java`:
 - **`StackDemo1.java`**: Validación de delimitadores
 - **`StackDemo2.java`**: Inversión del orden de palabras
 - **`StackDemo3.java`**: Evaluación de expreiones posfijas
 - **`StacksDemos.java`**: Clase coordinadora que ejecuta run() de cada demostración desde su constructor.
+
+## Ejercicios practicos 
+Implementaciones en `scr/stacks/exercises/` coordinadas por `StacksEjercicios` e invocadas desde `App.java`:
+
+-**`StackEjercicio1.java`**: Registro de números.
+-**`StackEjercicio2.java`**: Inversión de caracteres.
+-**`StackEjercicio3.java`**: Extracción de los últimos k elementos.
+-**`StackEjercicio5.java`**: Conversión decimal a binario.
+-**`StackEjercicio6.java`**: Copia independiente de una pila.
+-**`StackEjercicio7.java`**: Eliminación de un valor.
+-**`StackEjercicio10.java`**: Ordenamiento mediante pilas.
+-**`StackEjercicios.java`**: Clase coordinadora que ejecuta `run()` de cada ejercicio desde su constructor.
+
 
 
 ## Material de referencia

@@ -7,6 +7,7 @@ import models.Persona;
 public class StackEjemplos {
 
     public StackEjemplos() {
+        System.out.println("-------------------------------------------------");
         runEjemplo1();
         System.out.println("-------------------------------------------------");
         runEjemplo2();

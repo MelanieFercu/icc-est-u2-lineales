@@ -1,63 +1,74 @@
 package stacks.exercises;
 
 import java.util.ArrayDeque;
+import java.util.Arrays;
 import java.util.Deque;
+
 
 public class StacksEjercicio3 {
     
-    public static class ConvertidorBinario{
-
-        public String aBinario(int numero){
-            if (numero < 0){
-            throw new IllegalArgumentException("El numero no debe ser negativo");
-
+    public static class ExtractorElementos{
+        public int[] sacarUltimos(Deque<Integer> pila, int k){
+            if (pila == null){
+                throw new IllegalArgumentException("La pila no puede ser nula");
             }
-            if (numero == 0){
-            return "0";
+            if (k < 0){
+                throw new IllegalArgumentException("k no debe ser negativo");
             }
-            
-            Deque<Integer> residuos = new ArrayDeque<>();
-            int actual = numero;
-
-            //Divide sucesivamente entre 2 y apila el residuo
-            while (actual > 0){
-                residuos.push(actual % 2);
-                actual /= 2;
+            if (k == 0 || pila.isEmpty()){
+                return new int[0];
             }
 
-            //Extrae en orden LIFO para formar el número binario
-            StringBuilder binario = new StringBuilder();
-            while (!residuos.isEmpty()){
-                binario.append(residuos.pop());
+            int total = Math.min(k, pila.size());
+            int[] retirados = new int[total];
+
+            for (int i = 0; i < total; i++){
+                retirados[i] = pila.pop();
             }
-            return binario.toString();
+            return retirados;
+
         }
     }
 
-    //Ejecucion de los 4 casos
     public void run(){
-        System.out.println("3.05 -> Conversión decimal a binario");
-        
-        
+        System.out.println("3.03 -> Extracción de los últimos k elementos");
+        ExtractorElementos extractor = new ExtractorElementos();
+
         //Caso 1
-        ConvertidorBinario convertidor1 = new ConvertidorBinario();
-        int n1 = 13;
-        System.out.println("Caso 1 :\t" + n1 + " -> " + convertidor1.aBinario(n1));
-
+        Deque<Integer> p1 = new ArrayDeque<>();
+        p1.push(1);
+        p1.push(2);
+        p1.push(3);
+        int[] r1 = extractor.sacarUltimos(p1, 2);
+        System.out.println("Caso 1 :\tRetorno = " + Arrays.toString(r1)
+                    + " | Tamaño final :\t" + p1.size()
+                    + " | Restante :\t" + p1);
+        
         //Caso 2
-        ConvertidorBinario convertidor2 = new ConvertidorBinario();
-        int n2 = 8;
-        System.out.println("Caso 2 :\t" + n2 + " -> " + convertidor2.aBinario(n2));
-
+        Deque<Integer> p2 = new ArrayDeque<>();
+        p2.push(1);
+        int[] r2 = extractor.sacarUltimos(p2, 5);
+        System.out.println("Caso 2 .\tRetorno = " + Arrays.toString(r2)
+                + " | Tamaño final :\t" + p2.size()
+                + " | Restante :\t" + p2);
+        
         //Caso 3
-        ConvertidorBinario convertidor3 = new ConvertidorBinario();
-        int n3 = 0;
-        System.out.println("Caso 3 :\t" + n3 + " -> " + convertidor3.aBinario(n3));
-
+        Deque<Integer> p3 = new ArrayDeque<>();
+        p3.push(1);
+        int[] r3 = extractor.sacarUltimos(p3, 0);
+        System.out.println("Caso 3 :\tRetorno = " + Arrays.toString(r3)
+                + " | Tamaño final :\t" + p3.size()
+                + " | Restante :\t" + p3);
+        
         //Caso 4
-        ConvertidorBinario convertidor4 = new ConvertidorBinario();
-        int n4 = 42;
-        System.out.println("Caso 4 :\t" + n4 + " -> " + convertidor4.aBinario(n4));
-
+        Deque<Integer> p4 = new ArrayDeque<>();
+        p4.push(5);
+        p4.push(10);
+        p4.push(15);
+        p4.push(20);
+        int[] r4 = extractor.sacarUltimos(p4, 3);
+        System.out.println("Caso 4 :\tRetorno = " + Arrays.toString(r4)
+                + " | Tamaño final :\t" + p4.size()
+                + " | Restante :\t" + p4);
     }
 }
