@@ -82,14 +82,14 @@ Implementaciones en `scr/stacks/demos/` coordinar por `StackDemos` e invocar des
 ## Ejercicios practicos 
 Implementaciones en `scr/stacks/exercises/` coordinadas por `StacksEjercicios` e invocadas desde `App.java`:
 
--**`StackEjercicio1.java`**: Registro de números.
--**`StackEjercicio2.java`**: Inversión de caracteres.
--**`StackEjercicio3.java`**: Extracción de los últimos k elementos.
--**`StackEjercicio5.java`**: Conversión decimal a binario.
--**`StackEjercicio6.java`**: Copia independiente de una pila.
--**`StackEjercicio7.java`**: Eliminación de un valor.
--**`StackEjercicio10.java`**: Ordenamiento mediante pilas.
--**`StackEjercicios.java`**: Clase coordinadora que ejecuta `run()` de cada ejercicio desde su constructor.
+- **`StackEjercicio1.java`**: Registro de números.
+- **`StackEjercicio2.java`**: Inversión de caracteres.
+- **`StackEjercicio3.java`**: Extracción de los últimos k elementos.
+- **`StackEjercicio5.java`**: Conversión decimal a binario.
+- **`StackEjercicio6.java`**: Copia independiente de una pila.
+- **`StackEjercicio7.java`**: Eliminación de un valor.
+- **`StackEjercicio10.java`**: Ordenamiento mediante pilas.
+- **`StackEjercicios.java`**: Clase coordinadora que ejecuta `run()` de cada ejercicio desde su constructor.
 
 
 
